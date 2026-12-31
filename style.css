@@ -8,3 +8,34 @@
 
 .ticket .firework-launch{background:#e9c44f;color:#302819;touch-action:manipulation;user-select:none;-webkit-user-select:none;margin-top:12px;min-height:48px}.ticket .firework-launch:active{background:#fff0a0}.ticket #again{margin-top:10px}
 #view canvas.cleaning{cursor:url('./rag.svg') 25 25,crosshair}.ending{position:fixed;align-items:end;justify-items:center;padding:8px}.ending .ticket{max-width:760px;width:min(96vw,760px);padding:10px 18px;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:5px 12px;align-items:center}.ticket .star{display:none}.ticket .tag,.ticket h2,.ticket p{grid-column:1/-1;margin:0}.ticket h2{font-size:clamp(20px,3vw,32px)}.ticket p{font-size:13px;line-height:1.3}.ticket .action{margin:4px 0 0;padding:10px;font-size:14px}.fireworks{mix-blend-mode:screen}.ending .ticket .tag{justify-self:center}@media(max-width:760px){.ending .ticket{padding:8px;gap:4px}.ticket p{font-size:12px}}
+
+.bubble[hidden]{display:none!important}.bubble{max-width:34%;overflow-wrap:anywhere}
+
+/* V5: viewport-contained game, with only the worry list scrolling. */
+html,body{height:100%;width:100%;overflow:hidden;overscroll-behavior:none}
+.game{height:100dvh;min-height:0;max-height:100dvh;grid-template-rows:minmax(0,1fr);overflow:hidden}
+.scene{min-height:0;min-width:0}
+.panel{min-height:0;overflow:hidden;padding:clamp(8px,2.5dvh,27px) 24px;gap:clamp(5px,1.7dvh,18px)}
+.panel-top{padding-bottom:clamp(4px,1.4dvh,15px)}
+.panel h2{font-size:clamp(22px,4.2dvh,42px)}
+.panel form{gap:clamp(3px,.9dvh,9px)}
+textarea{height:clamp(44px,12dvh,100px);min-height:0;resize:none}
+.action{padding:clamp(6px,1.5dvh,15px) 12px}
+#clean{padding:clamp(5px,1.2dvh,12px)}
+.queue{display:flex;flex-direction:column;min-height:0;padding-top:clamp(4px,1.4dvh,14px);overflow:hidden}
+.worries{min-height:0;flex:1;max-height:none;overflow:auto;overscroll-behavior:contain;margin-top:5px}
+.privacy{margin-top:clamp(4px,1.4dvh,15px)}
+@media(max-width:760px){
+.game,.mobile .game{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,auto)}
+.scene,.mobile .scene{min-height:0;border-right:0}
+.panel,.mobile .panel{height:min(57dvh,440px);padding:7px 12px;gap:5px}
+.panel-top{padding-bottom:4px}.panel-top .tag{padding:3px 5px;font-size:10px}
+.panel h2{font-size:clamp(16px,2.8dvh,25px);line-height:1.05}.panel h2 br{display:none}
+.intro{font-size:11px;line-height:1.25}.intro br{display:none}
+.panel form{gap:3px}label{font-size:12px}textarea{height:clamp(34px,7dvh,60px);padding:5px 8px;font-size:16px}
+.fieldfoot{font-size:10px}.action{padding:5px 9px;font-size:13px}.key{padding:2px;font-size:9px}#clean{padding:5px;font-size:12px}
+.queue{padding-top:4px}.queue-title strong{font-size:12px}.queue-title span{font-size:11px;padding:2px 5px}.empty,.worry-item{font-size:11px;margin:0}.worry-item{padding:3px 5px}
+.privacy{font-size:10px;line-height:1.2;margin-top:4px}.privacy br{display:none}
+.brand h1{font-size:clamp(28px,5dvh,42px)}.brand p{margin:5px 0}.hud{top:8px;left:8px;right:8px}.scene-bottom{padding:4px;font-size:9px}
+}
+@media(min-width:761px) and (max-height:700px){.panel{padding:8px 16px;gap:6px}.intro{font-size:12px;line-height:1.3}.panel h2{font-size:26px}.privacy{font-size:10px}.panel-top{padding-bottom:5px}.action{font-size:14px}.queue-title strong{font-size:14px}}
